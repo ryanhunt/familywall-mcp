@@ -1,5 +1,20 @@
 # FamilyWall MCP
 
+> [!WARNING]
+> **This project is no longer maintained.** FamilyWall now provides an official,
+> hosted MCP server. Please use it instead of this repository:
+>
+> **`https://mcp.familywall.com/mcp`**
+>
+> It works with ChatGPT, Claude, Gemini and any assistant that supports remote
+> MCP connectors, signs in through FamilyWall itself (no credentials stored by
+> you), and does not require FamilyWall Premium. It covers calendar, lists,
+> meals and recipes, including editing and deleting. Setup instructions:
+> [Use FamilyWall in your AI assistant](https://support.familywall.com/en/support/solutions/articles/47001308120-use-familywall-in-your-ai-assistant).
+>
+> No further fixes, features or security updates will be made here. The code
+> below remains for reference only.
+
 A [Model Context Protocol](https://modelcontextprotocol.io) server that gives
 Claude, ChatGPT and other MCP clients access to a [FamilyWall](https://familywall.com)
 account: shopping and to-do lists, a timezone-aware view of the family calendar,
